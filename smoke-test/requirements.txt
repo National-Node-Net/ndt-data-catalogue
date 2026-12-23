@@ -24,7 +24,7 @@ opensearch-py==2.6.0
 # Avoid transient test collection failures observed with GeoAlchemy2 0.18.2
 GeoAlchemy2!=0.18.2
 
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 
 # For semantic search tests (embedding generation)
 litellm>=1.0.0
